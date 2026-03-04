@@ -1,0 +1,216 @@
+{
+    "All-in-bot": {
+        "bot 1 (1)": 15000,
+        "bot 2 (1)": 15000,
+        "bot 5 (1)": 15000,
+        "bot 6 (1)": -95790,
+        "bot3": 145000,
+        "bot4": 165000,
+        "bot5": 0,
+        "bot6": -35000
+    },
+    "bot 1 (1)": {
+        "All-in-bot": -15000,
+        "bot 2 (1)": 0,
+        "bot 5 (1)": 0,
+        "bot 6 (1)": -780,
+        "bot3": -6080,
+        "bot4": -8660,
+        "bot5": -6840,
+        "bot6": -4780
+    },
+    "bot 2 (1)": {
+        "All-in-bot": -15000,
+        "bot 1 (1)": 0,
+        "bot 5 (1)": 0,
+        "bot 6 (1)": -660,
+        "bot3": -7140,
+        "bot4": -8880,
+        "bot5": -6800,
+        "bot6": -5240
+    },
+    "bot 5 (1)": {
+        "All-in-bot": -15000,
+        "bot 1 (1)": 0,
+        "bot 2 (1)": 0,
+        "bot 6 (1)": -660,
+        "bot3": -6420,
+        "bot4": -9200,
+        "bot5": -6940,
+        "bot6": -5060
+    },
+    "bot 6 (1)": {
+        "All-in-bot": 95790,
+        "bot 1 (1)": 780,
+        "bot 2 (1)": 660,
+        "bot 5 (1)": 660,
+        "bot3": -7231,
+        "bot4": -8327,
+        "bot5": -6000,
+        "bot6": -4646
+    },
+    "bot3": {
+        "All-in-bot": -145000,
+        "bot 1 (1)": 6080,
+        "bot 2 (1)": 7140,
+        "bot 5 (1)": 6420,
+        "bot 6 (1)": 7231,
+        "bot4": 32509,
+        "bot5": -21867,
+        "bot6": -54185,
+        "all_in_bot": 150000,
+        "auction_aggressive_bot": 302454,
+        "auction_sniper_bot": 702262,
+        "bluff_bot": 64241,
+        "calling_station_bot": 15253
+    },
+    "bot4": {
+        "All-in-bot": -165000,
+        "bot 1 (1)": 8660,
+        "bot 2 (1)": 8880,
+        "bot 5 (1)": 9200,
+        "bot 6 (1)": 8327,
+        "bot3": -32509,
+        "bot5": -65043,
+        "bot6": -42711,
+        "all_in_bot": -40000,
+        "auction_aggressive_bot": 419584,
+        "auction_sniper_bot": 690210,
+        "bluff_bot": -155472
+    },
+    "bot5": {
+        "All-in-bot": 0,
+        "bot 1 (1)": 6840,
+        "bot 2 (1)": 6800,
+        "bot 5 (1)": 6940,
+        "bot 6 (1)": 6000,
+        "bot3": 21867,
+        "bot4": 65043,
+        "bot6": -54095,
+        "all_in_bot": 0,
+        "auction_aggressive_bot": 370594,
+        "auction_sniper_bot": 166116,
+        "bluff_bot": -25698
+    },
+    "bot6": {
+        "All-in-bot": 35000,
+        "bot 1 (1)": 4780,
+        "bot 2 (1)": 5240,
+        "bot 5 (1)": 5060,
+        "bot 6 (1)": 4646,
+        "bot3": 54185,
+        "bot4": 42711,
+        "bot5": 54095,
+        "all_in_bot": -5000,
+        "auction_aggressive_bot": -49816,
+        "auction_sniper_bot": 907846,
+        "bluff_bot": 88648
+    },
+    "all_in_bot": {
+        "auction_aggressive_bot": -70000,
+        "auction_sniper_bot": -90000,
+        "bluff_bot": -385000,
+        "bot3": -150000,
+        "bot4": 40000,
+        "bot5": 0,
+        "bot6": 5000,
+        "calling_station_bot": 90000,
+        "exploit_bot": 85000,
+        "maniac_bot": 160000,
+        "min_raise_bot": 10000,
+        "nit_bot": -2290,
+        "random_bot": 308862,
+        "slowplay_trap_bot": 62160
+    },
+    "auction_aggressive_bot": {
+        "all_in_bot": 70000,
+        "auction_sniper_bot": 25000,
+        "bluff_bot": -34614,
+        "bot3": -302454,
+        "bot4": -419584,
+        "bot5": -370594,
+        "bot6": 49816,
+        "calling_station_bot": -207108,
+        "exploit_bot": -189220,
+        "maniac_bot": -45000,
+        "min_raise_bot": 200000,
+        "nit_bot": 545353,
+        "random_bot": 667812,
+        "slowplay_trap_bot": 22631
+    },
+    "auction_sniper_bot": {
+        "all_in_bot": 90000,
+        "auction_aggressive_bot": -25000,
+        "bluff_bot": -702,
+        "bot3": -702262,
+        "bot4": -690210,
+        "bot5": -166116,
+        "bot6": -907846,
+        "calling_station_bot": -112968,
+        "exploit_bot": 62519,
+        "maniac_bot": -95000,
+        "min_raise_bot": -220000,
+        "nit_bot": 575726,
+        "random_bot": 646818,
+        "slowplay_trap_bot": -169238
+    },
+    "bluff_bot": {
+        "all_in_bot": 385000,
+        "auction_aggressive_bot": 34614,
+        "auction_sniper_bot": 702,
+        "bot3": -64241,
+        "bot4": 155472,
+        "bot5": 25698,
+        "bot6": -88648,
+        "calling_station_bot": 90788,
+        "exploit_bot": -245981,
+        "maniac_bot": 157752,
+        "min_raise_bot": 128206,
+        "nit_bot": 416352,
+        "random_bot": 848209,
+        "slowplay_trap_bot": -34772
+    },
+    "calling_station_bot": {
+        "all_in_bot": -90000,
+        "auction_aggressive_bot": 207108,
+        "auction_sniper_bot": 112968,
+        "bluff_bot": -90788,
+        "bot3": -15253
+    },
+    "exploit_bot": {
+        "all_in_bot": -85000,
+        "auction_aggressive_bot": 189220,
+        "auction_sniper_bot": -62519,
+        "bluff_bot": 245981
+    },
+    "maniac_bot": {
+        "all_in_bot": -160000,
+        "auction_aggressive_bot": 45000,
+        "auction_sniper_bot": 95000,
+        "bluff_bot": -157752
+    },
+    "min_raise_bot": {
+        "all_in_bot": -10000,
+        "auction_aggressive_bot": -200000,
+        "auction_sniper_bot": 220000,
+        "bluff_bot": -128206
+    },
+    "nit_bot": {
+        "all_in_bot": 2290,
+        "auction_aggressive_bot": -545353,
+        "auction_sniper_bot": -575726,
+        "bluff_bot": -416352
+    },
+    "random_bot": {
+        "all_in_bot": -308862,
+        "auction_aggressive_bot": -667812,
+        "auction_sniper_bot": -646818,
+        "bluff_bot": -848209
+    },
+    "slowplay_trap_bot": {
+        "all_in_bot": -62160,
+        "auction_aggressive_bot": -22631,
+        "auction_sniper_bot": 169238,
+        "bluff_bot": 34772
+    }
+}
